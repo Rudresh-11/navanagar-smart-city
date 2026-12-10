@@ -759,7 +759,7 @@ function HomePanel({
           <span>Book a visit</span>
         </button>
       </div>
-      <p className="nv-x__fine">Plans and room sizes are illustrative. Photos show a sample finish.</p>
+      <p className="nv-x__fine">Plans and room sizes are illustrative. Photos show a sample finish; bedroom and bath images are generated.</p>
     </div>
   );
 }

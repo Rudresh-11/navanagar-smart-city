@@ -6,7 +6,8 @@ All visuals (film, photos, icons, logo) were generated with Higgsfield AI.
 
 ## Upgrade (Dec 2026)
 
-- **Hero walkthrough extended.** Scenes 1-4 (district to window to living room) are untouched. Scenes 5-7 continue inside the flat (living room, kitchen and dining, back to the view) and fade into the Explorer. They were rendered locally as camera moves over frames of scene 4, so scene 5 starts on scene 4's last frame. No new AI generation was used. The script is `tools/render_interior.py`.
+- **Hero walkthrough extended.** Scenes 1-4 (district to window to living room) are untouched. Scenes 5-6 are one generated take (Higgsfield MAGI-2, 10 s, 1080p) that starts on scene 4's last frame and walks into the main bedroom. Scene 7 eases into the Explorer. The cut script is `tools/cut_walk.py`.
+- **Generated room images** (Higgsfield GPT Image 2.6): main bedroom, second bedroom and bathroom, styled from the living-room frame.
 - **Scroll cue** on the first scene (desktop), fading as soon as you scroll.
 - **Property Explorer** replaces the old residence picker (`src/components/site/explorer/`):
   - Building: three towers, click any floor.
@@ -14,7 +15,7 @@ All visuals (film, photos, icons, logo) were generated with Higgsfield AI.
   - Home: floor plan with room hotspots, a camera that zooms to each room, and a "walk to next room" control.
   - Amenities: hotspots on the masterplan.
   - Booking still pre-fills the visit form.
-- **Limits:** there is no bedroom or bathroom footage, so those rooms show plan views only. The 3 BHK corner homes use the separate sample-finish photo.
+- **Limits:** the 3 BHK third bedroom and dining room still show plan views only.
 
 ## Run locally
 

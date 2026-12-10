@@ -1,9 +1,9 @@
 /**
  * Scene data for the scroll-scrub journey. Scenes 1-4 are the original
  * single-shot film, split into four consecutive segments of the same take.
- * Scenes 5-7 continue the walkthrough inside the flat: camera moves rendered
- * from frames of scene 4 itself (scene 5 starts on scene 4's last frame), so
- * lighting and furniture match. Keep this array a module constant.
+ * Scenes 5-6 are one generated take (Higgsfield MAGI-2) that starts on scene
+ * 4's last frame and walks into the main bedroom; scene 7 is a push-in on its
+ * final frame fading to the page colour (tools/cut_walk.py). Keep this array a module constant.
  */
 import { createElement } from "react";
 
@@ -84,7 +84,7 @@ export const scrollScrubScenes: ScrollScrubScene[] = [
     title: "Warm oak, cool light, the whole city.",
   },
   {
-    body: "Full-height glass on two sides, so the skyline sits behind the sofa all evening.",
+    body: "Turn from the skyline, past the reading corner, and follow the oak wall toward the bedrooms.",
     clip: "assets/world/scene-05.mp4",
     id: "living",
     kicker: "Living room · 6.0 × 4.5 m",
@@ -92,25 +92,25 @@ export const scrollScrubScenes: ScrollScrubScene[] = [
     mobileClip: "assets/world/scene-05-mobile.mp4",
     mobilePoster: "assets/world/scene-05-mobile-poster.jpg",
     poster: "assets/world/scene-05-poster.jpg",
-    scroll: 1.2,
+    scroll: 1.3,
     title: "Stay a while by the glass.",
   },
   {
     align: "right",
-    body: "An island kitchen opens straight onto a six-seat dining corner with its own window.",
+    body: "A king bed facing the window, a full wall of oak wardrobes and the city lights beside you.",
     clip: "assets/world/scene-06.mp4",
-    id: "kitchen",
-    kicker: "Kitchen & dining · open plan",
-    label: "Kitchen",
+    id: "bedroom",
+    kicker: "Main bedroom",
+    label: "Bedroom",
     mobileClip: "assets/world/scene-06-mobile.mp4",
     mobilePoster: "assets/world/scene-06-mobile-poster.jpg",
     poster: "assets/world/scene-06-poster.jpg",
-    scroll: 1.3,
-    title: "Cook, gather, look out.",
+    scroll: 1.8,
+    title: "Wake up above the city.",
   },
   {
     actions: exploreHome,
-    body: "Walk the bedrooms, compare the four homes on every floor and see the price before you visit.",
+    body: "Walk every room, compare the four homes on each floor and see the price before you visit.",
     clip: "assets/world/scene-07.mp4",
     id: "view",
     kicker: "The rest of the home",
@@ -118,7 +118,7 @@ export const scrollScrubScenes: ScrollScrubScene[] = [
     mobileClip: "assets/world/scene-07-mobile.mp4",
     mobilePoster: "assets/world/scene-07-mobile-poster.jpg",
     poster: "assets/world/scene-07-poster.jpg",
-    scroll: 1.2,
+    scroll: 1.0,
     title: "Now find your own floor.",
   },
 ];
