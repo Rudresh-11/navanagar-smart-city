@@ -6,7 +6,7 @@ export function SiteNav() {
         <span>Navanagar</span>
       </a>
       <nav className="nv-nav__links" aria-label="Main">
-        <a href="#residences">Residences</a>
+        <a href="#residences">Explore</a>
         <a href="#city">City</a>
         <a href="#masterplan">Masterplan</a>
       </nav>

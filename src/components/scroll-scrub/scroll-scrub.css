@@ -81,6 +81,31 @@
   transform-origin: left center;
 }
 
+.scroll-scrub__cue {
+  position: absolute;
+  z-index: 5;
+  right: clamp(1.25rem, 6vw, 6rem);
+  bottom: clamp(5rem, 11vh, 7.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ss-muted);
+  opacity: clamp(0, calc(1 - var(--ss-progress) * 60), 1);
+  pointer-events: none;
+}
+
+.scroll-scrub__cue > * {
+  animation: scroll-scrub-cue-in 1.2s 1.1s both;
+}
+
+@keyframes scroll-scrub-cue-in {
+  from {
+    translate: 0 0.75rem;
+    opacity: 0;
+  }
+}
+
 .scroll-scrub__route {
   position: absolute;
   z-index: 6;
@@ -268,6 +293,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .scroll-scrub__cue > * {
+    animation: none;
+  }
+
   .scroll-scrub__chapter {
     min-height: 100dvh !important;
   }

@@ -134,6 +134,13 @@ html { scroll-behavior: smooth; background: var(--nv-bg); }
 .nv-cta-floor:hover .nv-cta-floor__arrow { transform: translateX(0.4rem); }
 .nv-cta-floor:hover { border-bottom-color: var(--nv-accent); }
 
+/* ---------- Hero scroll cue ---------- */
+.nv-cue__text { font-family: var(--nv-mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--nv-ink); opacity: 0.85; }
+.nv-cue__line { position: relative; display: block; width: 1px; height: 2.75rem; overflow: hidden; background: color-mix(in srgb, var(--nv-ink) 22%, transparent); }
+.nv-cue__line::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--nv-accent); animation: nv-cue-run 1.8s cubic-bezier(0.6, 0, 0.3, 1) infinite; }
+@keyframes nv-cue-run { to { top: 100%; } }
+@media (max-width: 860px) { .nv-page .scroll-scrub__cue { display: none; } }
+
 /* ---------- Residences ---------- */
 .nv-res { position: relative; z-index: 5; padding: clamp(5rem, 10vw, 9rem) var(--nv-pad) clamp(4rem, 8vw, 7rem); background: var(--nv-bg); }
 .nv-res__head { margin-bottom: 2.75rem; }

@@ -4,6 +4,18 @@ A one-page website for a concept smart city district: a scroll-driven film flies
 
 All visuals (film, photos, icons, logo) were generated with Higgsfield AI.
 
+## Upgrade (Dec 2026)
+
+- **Hero walkthrough extended.** Scenes 1-4 (district to window to living room) are untouched. Scenes 5-7 continue inside the flat (living room, kitchen and dining, back to the view) and fade into the Explorer. They were rendered locally as camera moves over frames of scene 4, so scene 5 starts on scene 4's last frame. No new AI generation was used. The script is `tools/render_interior.py`.
+- **Scroll cue** on the first scene (desktop), fading as soon as you scroll.
+- **Property Explorer** replaces the old residence picker (`src/components/site/explorer/`):
+  - Building: three towers, click any floor.
+  - Floor: plate with four homes, coloured by status.
+  - Home: floor plan with room hotspots, a camera that zooms to each room, and a "walk to next room" control.
+  - Amenities: hotspots on the masterplan.
+  - Booking still pre-fills the visit form.
+- **Limits:** there is no bedroom or bathroom footage, so those rooms show plan views only. The 3 BHK corner homes use the separate sample-finish photo.
+
 ## Run locally
 
 ```bash

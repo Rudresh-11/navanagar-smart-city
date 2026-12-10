@@ -51,6 +51,8 @@ export interface ScrollScrubProps {
   connectors?: (ScrollScrubConnector | null)[];
   theme: ScrollScrubTheme;
   className?: string;
+  /** Optional hint shown over the first scene; fades out as soon as scrolling starts. */
+  cue?: ReactNode;
   onActiveSectionChange?: (index: number) => void;
 }
 
@@ -171,6 +173,7 @@ export function ScrollScrub({
   connectors,
   theme,
   className,
+  cue,
   onActiveSectionChange,
 }: ScrollScrubProps) {
   const rootRef = useRef<HTMLElement>(null);
@@ -628,6 +631,12 @@ export function ScrollScrub({
             );
           })}
         </div>
+
+        {cue ? (
+          <div aria-hidden="true" className="scroll-scrub__cue">
+            {cue}
+          </div>
+        ) : null}
 
         <div aria-hidden="true" className="scroll-scrub__progress">
           <span />

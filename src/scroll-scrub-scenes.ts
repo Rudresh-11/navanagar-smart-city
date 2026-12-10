@@ -1,7 +1,9 @@
 /**
- * Scene data for the scroll-scrub journey. Single-shot film, split into four
- * consecutive segments of the same take so each chapter owns a slice.
- * Keep this array a module constant.
+ * Scene data for the scroll-scrub journey. Scenes 1-4 are the original
+ * single-shot film, split into four consecutive segments of the same take.
+ * Scenes 5-7 continue the walkthrough inside the flat: camera moves rendered
+ * from frames of scene 4 itself (scene 5 starts on scene 4's last frame), so
+ * lighting and furniture match. Keep this array a module constant.
  */
 import { createElement } from "react";
 
@@ -21,6 +23,13 @@ const pickFloor = createElement(
   "a",
   { className: "nv-cta-floor", href: "#residences" },
   "Pick a floor",
+  createElement("span", { "aria-hidden": "true", className: "nv-cta-floor__arrow" }, "→"),
+);
+
+const exploreHome = createElement(
+  "a",
+  { className: "nv-cta-floor", href: "#residences" },
+  "Explore floors and homes",
   createElement("span", { "aria-hidden": "true", className: "nv-cta-floor__arrow" }, "→"),
 );
 
@@ -73,5 +82,43 @@ export const scrollScrubScenes: ScrollScrubScene[] = [
     poster: "assets/world/scene-04-poster.jpg",
     scroll: 1.6,
     title: "Warm oak, cool light, the whole city.",
+  },
+  {
+    body: "Full-height glass on two sides, so the skyline sits behind the sofa all evening.",
+    clip: "assets/world/scene-05.mp4",
+    id: "living",
+    kicker: "Living room · 6.0 × 4.5 m",
+    label: "Living",
+    mobileClip: "assets/world/scene-05-mobile.mp4",
+    mobilePoster: "assets/world/scene-05-mobile-poster.jpg",
+    poster: "assets/world/scene-05-poster.jpg",
+    scroll: 1.2,
+    title: "Stay a while by the glass.",
+  },
+  {
+    align: "right",
+    body: "An island kitchen opens straight onto a six-seat dining corner with its own window.",
+    clip: "assets/world/scene-06.mp4",
+    id: "kitchen",
+    kicker: "Kitchen & dining · open plan",
+    label: "Kitchen",
+    mobileClip: "assets/world/scene-06-mobile.mp4",
+    mobilePoster: "assets/world/scene-06-mobile-poster.jpg",
+    poster: "assets/world/scene-06-poster.jpg",
+    scroll: 1.3,
+    title: "Cook, gather, look out.",
+  },
+  {
+    actions: exploreHome,
+    body: "Walk the bedrooms, compare the four homes on every floor and see the price before you visit.",
+    clip: "assets/world/scene-07.mp4",
+    id: "view",
+    kicker: "The rest of the home",
+    label: "Explore",
+    mobileClip: "assets/world/scene-07-mobile.mp4",
+    mobilePoster: "assets/world/scene-07-mobile-poster.jpg",
+    poster: "assets/world/scene-07-poster.jpg",
+    scroll: 1.2,
+    title: "Now find your own floor.",
   },
 ];
