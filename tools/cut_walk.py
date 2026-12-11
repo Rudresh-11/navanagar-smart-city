@@ -16,7 +16,7 @@ import numpy as np
 
 src, out = sys.argv[1], Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
-BG = np.array((0x26, 0x1A, 0x0E), np.uint8)  # #0E1A26, BGR
+BG = np.array((0x13, 0x0E, 0x15), np.uint8)  # #150E13, BGR (page ground)
 
 cap = cv2.VideoCapture(src)
 frames = []

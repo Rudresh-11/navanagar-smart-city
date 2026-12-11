@@ -1,9 +1,9 @@
 export function SiteNav() {
   return (
     <header className="nv-nav">
-      <a className="nv-nav__brand" href="#district" aria-label="Navanagar, back to top">
+      <a className="nv-nav__brand" href="#district" aria-label="Dreamland Developers, back to top">
         <img src="assets/brand/mark.png" alt="" width={28} height={28} />
-        <span>Navanagar</span>
+        <span>Dreamland Developers</span>
       </a>
       <nav className="nv-nav__links" aria-label="Main">
         <a href="#residences">Explore</a>

@@ -117,7 +117,7 @@ export function PropertyExplorer({ onBook }: { onBook: (code: string) => void })
 
       {view !== "amenities" ? (
         <nav className="nv-x__crumbs" aria-label="Where you are">
-          <span>Navanagar</span>
+          <span>Dreamland</span>
           {crumbs.map((c, i) => {
             const last = i === crumbs.length - 1;
             const go = c.onClick ?? (c.to ? () => setView(c.to as View) : undefined);
@@ -226,19 +226,19 @@ function BuildingView({
     <svg className="nv-bld" viewBox={`0 0 ${B_W} 540`} role="img" aria-label={`Three towers. ${towerById(towerId).name}, floor ${floor} selected.`}>
       <defs>
         <linearGradient id="nv-sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#13263a" />
-          <stop offset="0.7" stopColor="#1d3146" />
-          <stop offset="1" stopColor="#3a3346" />
+          <stop offset="0" stopColor="#150e13" />
+          <stop offset="0.7" stopColor="#21151c" />
+          <stop offset="1" stopColor="#3b222c" />
         </linearGradient>
         <linearGradient id="nv-glass" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#2a3d52" />
-          <stop offset="0.5" stopColor="#3b4f63" />
-          <stop offset="1" stopColor="#263749" />
+          <stop offset="0" stopColor="#2c232a" />
+          <stop offset="0.5" stopColor="#3d3239" />
+          <stop offset="1" stopColor="#272026" />
         </linearGradient>
       </defs>
       <rect width={B_W} height="540" fill="url(#nv-sky)" />
       {/* distant city */}
-      <g fill="#20344a" opacity="0.9">
+      <g fill="#1f161c" opacity="0.9">
         {Array.from({ length: 26 }, (_, i) => {
           const h = 30 + ((i * 53) % 70);
           return <rect key={i} x={i * 24} y={B_GROUND - h} width={20} height={h} />;

@@ -13,10 +13,10 @@ import type {
 } from "@/components/scroll-scrub/scroll-scrub";
 
 export const scrollScrubTheme: ScrollScrubTheme = {
-  accent: "#5BB48C",
-  background: "#0E1A26",
-  ink: "#ECE7DE",
-  muted: "#A9B4BF",
+  accent: "#C8A26B",
+  background: "#150E13",
+  ink: "#EFE7DC",
+  muted: "#A89BA4",
 };
 
 const pickFloor = createElement(
@@ -39,7 +39,7 @@ export const scrollScrubScenes: ScrollScrubScene[] = [
     body: "Three residential towers on a twelve acre park, a tram at the door and a grid that runs on the sun.",
     clip: "assets/world/scene-01.mp4",
     id: "district",
-    kicker: "Navanagar Smart City",
+    kicker: "Dreamland Developers",
     label: "District",
     mobileClip: "assets/world/scene-01-mobile.mp4",
     mobilePoster: "assets/world/scene-01-mobile-poster.jpg",

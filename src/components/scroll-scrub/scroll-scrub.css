@@ -195,7 +195,7 @@
   max-width: 30ch;
   margin: 0 0 1rem;
   color: var(--ss-accent);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -206,7 +206,7 @@
   margin: 0;
   color: var(--ss-ink);
   font: inherit;
-  font-size: clamp(2.75rem, 6vw, 6.75rem);
+  font-size: clamp(2.2rem, 4.8vw, 5.4rem);
   font-weight: 700;
   line-height: 0.94;
   letter-spacing: -0.045em;
@@ -217,7 +217,7 @@
   max-width: 42ch;
   margin: 1.5rem 0 0;
   color: var(--ss-muted);
-  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  font-size: clamp(0.84rem, 1.08vw, 0.96rem);
   line-height: 1.55;
 }
 
@@ -234,7 +234,7 @@
   padding: 0.45rem 0.7rem;
   border: 1px solid color-mix(in srgb, var(--ss-ink) 20%, transparent);
   color: var(--ss-ink);
-  font-size: 0.82rem;
+  font-size: 0.75rem;
 }
 
 .scroll-scrub__actions {
@@ -288,7 +288,7 @@
 
   .scroll-scrub__title {
     max-width: 14ch;
-    font-size: clamp(2.3rem, 11vw, 4.5rem);
+    font-size: clamp(1.84rem, 8.8vw, 3.6rem);
   }
 }
 

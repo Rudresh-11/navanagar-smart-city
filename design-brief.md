@@ -1,4 +1,4 @@
-# Navanagar Smart City: design brief
+# Dreamland Developers: design brief
 
 **Design read:** For home buyers and families comparing new city living; the register is calm, assured and quietly futuristic, like a well-run city at dusk.
 
@@ -6,13 +6,14 @@
 
 **Delivery tier:** cinema.
 
-**Locked palette:**
-- Night slate ground `#0E1A26`, raised surface `#152536`, line `#26384B`
-- Bone ink `#ECE7DE`, muted ink `#A9B4BF`
-- Single accent, jade `#5BB48C` (available units, active states, focus)
-- Defense: dusk sky and glass from the film give the cool ground; jade ties to the park and to "available"; warm oak lives only in the photography.
+**Locked palette (velvet, Dec 2026):** five colours; surfaces and lines are `color-mix` of ink into the ground.
+- Velvet night ground `#150E13`
+- Red velvet `#8E2436`: fills only (CTAs, selected tab, selection). It is too dark to read as text or a thin line on the ground.
+- Lantern brass `#C8A26B`: eyebrows, focus rings, links, "available" units, lit floors
+- Bone ink `#EFE7DC`, dusk mauve muted ink `#A89BA4`
+- Defense: red velvet picks up the oxblood cushions and leather in the interiors; brass is the colour of the lit windows, so "available" reads as a lit home. Red never marks status, because in listings red reads as "sold". Scene 7 of the film fades to the ground colour, so a ground change means re-tinting that clip (`tools/cut_walk.py`).
 
-**Locked type:** Outfit (display + body, 300 to 600) + IBM Plex Mono (unit codes, prices, specs). No serif: the brand is civic and modern, not heritage.
+**Locked type (Dec 2026, via ui-ux-pro-max luxury real-estate pairings):** Cormorant 500/600 for display (hero titles, section heads, big figures), Montserrat 400 to 600 for body and UI, IBM Plex Mono for unit codes, prices and specs. The scale is 80% of the original, with floors: labels 12px, body/UI 13px, lead 13.5px. Touch screens keep form fields at 16px so iOS doesn't zoom. Cormorant runs small, so its tracking stays near 0, never the tight negative tracking a sans takes.
 
 Animation mode: animated-website
 
